@@ -1,4 +1,4 @@
-// version 3f63695c
+// version 5e1c1123
 // con internet carga siempre la ultima version; guarda una copia para abrirla sin conexion
 const C = 'habitacion-ver', F = ['./', 'datos.bin', 'manifest.webmanifest', 'icono-180.png', 'icono-192.png', 'icono-512.png'];
 let nueva = false;
