@@ -1,4 +1,4 @@
-// version 9affbc21
+// version c42e17f8
 // guarda la app en el movil para abrirla sin internet; si hay conexion, la renueva sola para la proxima vez
 const C = 'habitacion-ver', F = ['./', 'datos.bin', 'manifest.webmanifest', 'icono-180.png', 'icono-192.png', 'icono-512.png'];
 let nueva = false;
